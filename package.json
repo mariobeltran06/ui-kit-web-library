@@ -6,7 +6,9 @@
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "build-library": "ng build ui-kit",
+    "install-local-library": "npm run build-library && npm link ./dist/ui-kit && npm i ./dist/ui-kit"
   },
   "prettier": {
     "overrides": [
@@ -26,6 +28,8 @@
     "@angular/forms": "^20.1.0",
     "@angular/platform-browser": "^20.1.0",
     "@angular/router": "^20.1.0",
+    "@mariobeltran06/ui-kit": "file:dist/ui-kit",
+    "drstyles": "github:nayosx/drstyles#development",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.0"
@@ -41,6 +45,7 @@
     "karma-coverage": "~2.2.0",
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
+    "ng-packagr": "^20.1.0",
     "typescript": "~5.8.2"
   }
 }

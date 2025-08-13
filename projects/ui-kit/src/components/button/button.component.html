@@ -1,0 +1,10 @@
+<button
+  class=""
+  [ngClass]="[
+    color === 'primary' ? 'primary' : '',
+    color === 'secondary' ? 'secondary' : ''
+  ]"
+  (click)="onClick()"
+>
+  {{ label }}
+</button>
